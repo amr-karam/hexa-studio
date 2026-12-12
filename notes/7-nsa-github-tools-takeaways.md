@@ -1,4 +1,11 @@
-# 7 GitHub Tools the NSA Uses (That Anyone Can Download) — Key Takeaways
+---
+title: "7 GitHub Tools the NSA Uses (That Anyone Can Download) - Key Takeaways"
+date: "2026-11-11T02:25:02.000Z"
+thumbnail: "thumbnail.jpg"
+epub: "7-nsa-github-tools-takeaways.epub"
+---
+
+# 7 GitHub Tools the NSA Uses (That Anyone Can Download) - Key Takeaways
 
 [![Video thumbnail](https://i.ytimg.com/vi/i-V89uYnCZ4/maxresdefault.jpg)](https://www.youtube.com/watch?v=i-V89uYnCZ4)
 

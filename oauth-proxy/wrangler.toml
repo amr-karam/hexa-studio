@@ -1,0 +1,8 @@
+name = "hexa-studio-decap-oauth"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# amr-karam/hexa-studio is a public repo, so the OAuth app only needs
+# public_repo scope. Set to "1" if the repo ever becomes private.
+[vars]
+GITHUB_REPO_PRIVATE = "0"

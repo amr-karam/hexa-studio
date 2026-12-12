@@ -7,6 +7,9 @@ backend:
   name: github
   repo: amr-karam/hexa-studio
   branch: master
+  # OAuth proxy (oauth-proxy/ in this repo): after deploying the Worker,
+  # uncomment and set base_url to its URL:
+  # base_url: https://hexa-studio-decap-oauth.<subdomain>.workers.dev
 
 collections:
   - name: notes
