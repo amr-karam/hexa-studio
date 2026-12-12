@@ -4,6 +4,10 @@ GitHub Pages cannot run the OAuth handshake Decap's GitHub backend needs, so
 `/admin/` logins go through this small Cloudflare Worker. It implements the
 two endpoints Decap expects: `/auth` and `/callback`.
 
+> **Fast path:** run `powershell -ExecutionPolicy Bypass -File scripts\setup-auth.ps1`
+> from the repo root — it fixes the token, signs in to Cloudflare, deploys this
+> Worker, and sets `base_url`. Manual steps below remain the reference. Model: `docs/agent-auth.md`.
+
 ## One-time setup (manual)
 
 1. **Create a GitHub OAuth App** at
