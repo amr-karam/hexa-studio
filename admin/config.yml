@@ -1,24 +1,52 @@
+site_url: https://amr-karam.github.io/hexa-studio/
+display_url: https://amr-karam.github.io/hexa-studio/
+media_folder: "notes"
+public_folder: "/notes"
+
+backend:
+  name: github
+  repo: amr-karam/hexa-studio
+  branch: master
+
 collections:
-  notes:
-    name: Notes
+  - name: notes
     label: Notes
     folder: notes
     create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    fields:
-      - { name: title, label: "Title", widget: text }
-      - { name: body, label: "Body", widget: text, required: true }
-      - { name: date, label: "Date", widget: datetime }
-      - { name: thumbnail, label: "Thumbnail", widget: image }
-      - { name: epub, label: "EPUB", widget: file }
-  pages:
-    name: Pages
-    label: Pages
-    file: true
     slug: "{{slug}}"
+    extension: md
+    format: frontmatter
     fields:
-      - { name: slug, label: "Slug", widget: text, required: true }
-</collections>
-</files>
-</admin>
-</code>
+      - { label: "Title", name: title, widget: string, required: true }
+      - { label: "Date", name: date, widget: datetime, required: false }
+      - { label: "Thumbnail", name: thumbnail, widget: image, required: false }
+      - { label: "EPUB", name: epub, widget: file, required: false }
+      - { label: "Body", name: body, widget: markdown, required: true }
+  - name: pages
+    label: Pages
+    files:
+      - name: index
+        label: "index.html"
+        file: "index.html"
+        fields:
+          - { label: "Body", name: body, widget: code, required: false }
+      - name: project
+        label: "project.html"
+        file: "project.html"
+        fields:
+          - { label: "Body", name: body, widget: code, required: false }
+      - name: hexa-live
+        label: "hexa-live.html"
+        file: "hexa-live.html"
+        fields:
+          - { label: "Body", name: body, widget: code, required: false }
+      - name: notes-nsa-github-tools
+        label: "notes-nsa-github-tools.html"
+        file: "notes-nsa-github-tools.html"
+        fields:
+          - { label: "Body", name: body, widget: code, required: false }
+      - name: 404
+        label: "404.html"
+        file: "404.html"
+        fields:
+          - { label: "Body", name: body, widget: code, required: false }
