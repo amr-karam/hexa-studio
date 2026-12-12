@@ -1,0 +1,24 @@
+collections:
+  notes:
+    name: Notes
+    label: Notes
+    folder: notes
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { name: title, label: "Title", widget: text }
+      - { name: body, label: "Body", widget: text, required: true }
+      - { name: date, label: "Date", widget: datetime }
+      - { name: thumbnail, label: "Thumbnail", widget: image }
+      - { name: epub, label: "EPUB", widget: file }
+  pages:
+    name: Pages
+    label: Pages
+    file: true
+    slug: "{{slug}}"
+    fields:
+      - { name: slug, label: "Slug", widget: text, required: true }
+</collections>
+</files>
+</admin>
+</code>
